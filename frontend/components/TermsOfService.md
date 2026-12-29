@@ -17,6 +17,7 @@ You must not use our Services in a manner that violates our Terms or applicable 
 - Don't automatically or programmatically upload files that you didn't manually decide to upload. If you need cloud storage for your app (e.g., to handle user-uploaded content), please use a cloud service intended for object storage (such as Backblaze B2, Cloudflare R2, or Amazon S3).
 - Don't make sexually explicit content available to anyone under the age of 18.
 - Don't do anything that sexualizes children in any way (real or fictional), or that we determine may contribute to the normalization of child sexual abuse.
+- Don't share non-consensual intimate imagery, including AI-generated intimate imagery of people without their consent.
 - Don't violate anyone's intellectual property or other rights, such as by participating in copyright infringement or piracy. (Regardless of the ethics of piracy, we're required to act against it, so please be mindful that using our Services for piracy puts additional strain on us.)
 - Don't share real media depicting gore, excessive violence, or animal harm, especially with the intention to harass or shock others.
 
